@@ -1,0 +1,1 @@
+Embeddings map text into vectors so semantically similar text has nearby representations. In lightweight systems, TF-IDF vectors can be used to rank text relevance with cosine similarity.

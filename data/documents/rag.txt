@@ -1,0 +1,1 @@
+Retrieval-augmented generation (RAG) combines information retrieval with text generation. A retriever fetches relevant context from a knowledge base, and a generator uses that context to produce grounded answers.

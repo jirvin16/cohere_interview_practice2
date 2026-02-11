@@ -1,0 +1,20 @@
+[project]
+name = "simple-rag-qa"
+version = "0.1.0"
+description = "A simple retrieval-augmented QA pipeline with citations"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.26.0",
+  "scikit-learn>=1.4.0",
+]
+
+[project.scripts]
+simple-rag = "simple_rag.cli:main"
+
+[build-system]
+requires = ["hatchling>=1.24.0"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/simple_rag"]
